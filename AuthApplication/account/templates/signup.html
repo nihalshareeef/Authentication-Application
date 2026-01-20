@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <title>Title</title>
+    <!-- Required meta tags -->
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no" />
+
+    <!-- Bootstrap CSS v5.2.1 -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-T3c6CoIi6uLrA9TneNEoa7RxnatzjcDSCmG1MXxSR1GAsXEV/Dwwykc2MPK8M2HN" crossorigin="anonymous" />
+    <header>
+        <!-- place navbar here -->
+    </header>
+    <main></main>
+    <footer>
+        <!-- place footer here -->
+    </footer>
+    <!-- Bootstrap JavaScript Libraries -->
+    <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.8/dist/umd/popper.min.js"
+        integrity="sha384-I7E8VVD/ismYTF4hNIPjVp/Zjvgyol6VFvRkX/vR+Vc4jQkC+hVqc2pM8ODewa9r"
+        crossorigin="anonymous"></script>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.min.js"
+        integrity="sha384-BBtl+eGJRgqQAUMxJ7pMwbEyER4l1g+O15P+16Ep7Q9Q+zqX6gSbd85u4mG4QzX+"
+        crossorigin="anonymous"></script>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        /* BLACK BACKGROUND */
+        body {
+            background: rgb(218, 214, 214);
+            color: white;
+            min-height: 100vh;
+        }
+
+        /* TITLE TOP CENTER */
+        .page-title {
+            text-align: center;
+            font-size: 40px;
+            margin-top: 40px;
+            font-weight: bold;
+        }
+
+        /* FORM CENTER */
+        .form-wrapper {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            margin-top: 50px;
+        }
+
+        /* FORM CARD */
+        .reg-form {
+            width: 420px;
+            padding: 30px;
+            background: #111;
+            border-radius: 12px;
+            box-shadow: 0px 0px 20px rgba(255, 255, 255, 0.08);
+        }
+
+        /* LABELS */
+        .reg-form label {
+            display: block;
+            margin-bottom: 6px;
+            font-size: 14px;
+            font-weight: 500;
+        }
+
+        /* INPUT FIELDS */
+        .reg-form input {
+            width: 100%;
+            padding: 10px;
+            border: 1px solid #333;
+            border-radius: 6px;
+            background: rgb(237, 232, 232);
+            color: white;
+            margin-bottom: 15px;
+        }
+
+        /* INPUT FOCUS */
+        .reg-form input:focus {
+            outline: none;
+            border-color: #00ff99;
+        }
+
+        /* BUTTON CENTER */
+        .btn-center {
+            text-align: center;
+            margin-top: 10px;
+        }
+
+        /* SUBMIT BUTTON */
+        .submit-btn {
+            padding: 12px 30px;
+            border: none;
+            border-radius: 8px;
+            background: #00ff99;
+            font-size: 16px;
+            font-weight: bold;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        .submit-btn:hover {
+            background: #00cc77;
+        }
+
+        /* REMOVE BULLET PASSWORD HELP TEXT */
+        .reg-form ul {
+            margin: 10px 0;
+            padding-left: 20px;
+            color: #aaa;
+            font-size: 12px;
+        }
+    </style>
+</head>
+
+<body>
+    <h1 class="page-title">User Registration</h1>
+
+    <div class="form-wrapper">
+        <form action="" method="post" class="reg-form">
+            {% csrf_token %}
+
+            <table class="table">
+                {{ form.as_table }}
+            </table>
+
+            <div class="btn-center">
+                <button type="submit" class="submit-btn">Submit</button>
+            </div>
+        </form>
+    </div>
+</body>
+
+</html>
